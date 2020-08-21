@@ -18,4 +18,4 @@ https://forum.unity.com/attachments/crestoceanguide-pdf.465266/
 ## Related Issues
 
 [Ocean lighting issues when using Enviro](https://github.com/crest-ocean/crest/issues/294)
-[Water at horizon edge is black with Enviro](https://github.com/crest-ocean/crest/issues/617#issuecomment-678539042)
+[Water at horizon edge is black with Enviro](https://github.com/crest-ocean/crest/issues/617)
