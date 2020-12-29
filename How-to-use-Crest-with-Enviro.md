@@ -15,6 +15,16 @@ Original Source:
 
 https://forum.unity.com/attachments/crestoceanguide-pdf.465266/
 
+## Issues
+
+### Volumetric Lighting
+
+Volumetric lighting is causing the ocean to appear overly transparent.
+
+![Enviro Volumetric Light Issue](https://cdn.discordapp.com/attachments/568134291540803595/793146264975441930/Volume_Light_Crest.jpg)
+
+Ray length in Enviro settings reduces this issue.
+
 ## Related Issues
 
 - [Ocean lighting issues when using Enviro](https://github.com/crest-ocean/crest/issues/294)
