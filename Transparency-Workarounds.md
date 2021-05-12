@@ -1,6 +1,6 @@
 ## Rendering Transparent Object Behind Surface
 
-@Cotanius on Discord shared their solution solving their transparency issue by rendering the transparent object before the transparent pass.
+@Cotanius on Discord shared a solution ([source](https://programmer.group/some-learning-tidy-ups-for-unity-commandbuffer.html)) for solving their transparency issue by rendering the transparent object before the transparent pass.
 
 ![s](https://cdn.discordapp.com/attachments/568134291540803595/842047744259784734/unknown.png)
 Fixed and broken respectively.
