@@ -11,7 +11,7 @@ Even more sadly, the situation is worse for OMVs. Water can be coerced to render
 Possible solutions:
 
 * Write out MVs ourselves, using a render hook? We just need our water to be included in CMVs, i.e. using the correct depth
-* Can we output our own MVs somehow? Didnt see an output on the SG
+* Somehow fix the aforementioned spikes. Probably changing the meshing approach.
 
 # Resources
 
