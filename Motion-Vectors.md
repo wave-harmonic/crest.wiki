@@ -10,7 +10,7 @@ Even more sadly, the situation is worse for OMVs. Water can be coerced to render
 
 Possible solutions:
 
-* Write out MVs ourselves, using a render hook? We just need our water to be included in CMVs, i.e. using the correct depth
+* Write out MVs ourselves, using a render hook? We just need our water to be included in CMVs, i.e. using the correct depth. UPDATE: its not obvious where this hook can be done. https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@12.0/manual/Custom-Pass-Injection-Points.html
 * Somehow fix the aforementioned spikes. Probably changing the meshing approach.
 
 # Resources
