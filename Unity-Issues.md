@@ -5,6 +5,8 @@ It will greatly help _Crest_ if you could vote on the following issues:
 - [Camera With XR Rendering Disabled Does Not Match the Output of the Editor](https://issuetracker.unity3d.com/issues/openxr-camera-with-xr-rendering-disabled-does-not-match-the-output-of-the-editor)
 - [Default References of Nested Serializable Classes Are Not Exposed in the Inspector](https://issuetracker.unity3d.com/issues/default-references-of-nested-serializable-classes-are-not-exposed-in-the-inspector)
 - [Crash When Calling Default Interface Method From Virtual Method With Same Name](https://issuetracker.unity3d.com/issues/crash-when-calling-default-interface-method-from-virtual-method-with-same-name)
+- [The "Serialized Material Properties" Texture Does Not Copy to a "Non-Serialized Runtime Properties in the Shaders" Texture When Using "CopyMatchingPropertiesFromMaterial"](https://issuetracker.unity3d.com/issues/the-serialized-material-properties-texture-does-not-copy-to-a-non-serialized-runtime-properties-in-the-shaders-texture-when-using-copymatchingpropertiesfrommaterial)
+- [Depth Is Not Rendered in a Depth-Only Camera Set Up by a Custom Script](https://issuetracker.unity3d.com/issues/depth-is-not-rendered-in-a-depth-only-camera-which-is-set-up-by-a-custom-script)
 
 Won't Fix:
 - ["Shader Error in 'Master': Redefinition of '_SpecColor'" when Specular Color has reference set to "_SpecColor" and the ShaderGraph uses built-in target](https://issuetracker.unity3d.com/issues/shader-error-in-master-redefinition-of-speccolor-when-specular-color-has-reference-set-to-speccolor-and-the-shadergraph-uses-built-in-target)
