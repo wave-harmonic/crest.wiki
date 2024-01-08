@@ -5,7 +5,6 @@ It will greatly help _Crest_ if you could vote on the following issues:
 - [Discrepancy Between the Render Texture and the Actual Render When Using the Camera.Render Method and the Light Probe System Is Set to Light Probe Groups](https://issuetracker.unity3d.com/issues/discrepancy-between-the-render-texture-and-the-actual-render-when-using-the-camera-dot-render-method-and-the-light-probe-system-is-set-to-light-probe-groups)
 - [Camera With XR Rendering Disabled Does Not Match the Output of the Editor](https://issuetracker.unity3d.com/issues/openxr-camera-with-xr-rendering-disabled-does-not-match-the-output-of-the-editor)
 - [Default References of Nested Serializable Classes Are Not Exposed in the Inspector](https://issuetracker.unity3d.com/issues/default-references-of-nested-serializable-classes-are-not-exposed-in-the-inspector)
-- [Crash When Calling Default Interface Method From Virtual Method With Same Name](https://issuetracker.unity3d.com/issues/crash-when-calling-default-interface-method-from-virtual-method-with-same-name)
 - [The "Serialized Material Properties" Texture Does Not Copy to a "Non-Serialized Runtime Properties in the Shaders" Texture When Using "CopyMatchingPropertiesFromMaterial"](https://issuetracker.unity3d.com/issues/the-serialized-material-properties-texture-does-not-copy-to-a-non-serialized-runtime-properties-in-the-shaders-texture-when-using-copymatchingpropertiesfrommaterial)
 
 Won't Fix:
